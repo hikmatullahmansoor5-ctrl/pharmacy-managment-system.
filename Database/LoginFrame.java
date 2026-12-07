@@ -10,6 +10,7 @@ public class LoginFrame extends JFrame {
     private final Color NAVY = new Color(20, 43, 75);
     private final Color BLUE = new Color(35, 115, 190);
     private final Color BG = new Color(243, 247, 252);
+
     private final Color WHITE = Color.WHITE;
     private final Color TEXT = new Color(45, 57, 75);
     private final Color MUTED = new Color(120, 135, 155);
